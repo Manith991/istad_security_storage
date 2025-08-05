@@ -1,5 +1,5 @@
 import { useParams } from "react-router";
-import { useGetProductByIdQuery } from "../redux/api";
+import { useGetProductByIdQuery } from "../redux/feature/car/car";
 
 export default function DetailProductPage() {
   const params = useParams();
@@ -14,7 +14,7 @@ export default function DetailProductPage() {
         {/* Image gallery */}
         <div className="mx-auto mt-6 max-w-2xl sm:px-6 lg:grid lg:max-w-7xl lg:grid-cols-3 lg:gap-8 lg:px-8">
           <img
-          /** Use fakestoreapi */
+            /** Use fakestoreapi */
             // alt={data?.product.title}
             // src={data?.product.image}
             /**Use our api */

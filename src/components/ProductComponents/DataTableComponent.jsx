@@ -1,7 +1,7 @@
 import DataTable from 'react-data-table-component';
-import { useGetProductsQuery } from '../../redux/api';
 import { useMemo } from 'react';
 import { FiEdit, FiTrash2, FiEye } from 'react-icons/fi';
+import { useGetProductsQuery } from '../../redux/feature/car/car';
 
 const DataTableProduct = () => {
     const { data = [], isLoading, isError } = useGetProductsQuery({
@@ -28,12 +28,22 @@ const DataTableProduct = () => {
             width: '100px',
         },
         {
-            name: 'Make',
+            name: 'Name',
             selector: row => row.make,
             sortable: true,
             cell: row => (
                 <span className="font-medium text-gray-800 dark:text-gray-200">
                     {row.make}
+                </span>
+            ),
+        },
+         {
+            name: 'Model',
+            selector: row => row.model,
+            sortable: true,
+            cell: row => (
+                <span className="font-medium text-gray-800 dark:text-gray-200">
+                    {row.model}
                 </span>
             ),
         },

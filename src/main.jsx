@@ -2,7 +2,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import HomePage from "./pages/HomePage";
-import { LoginComponent } from "./components/AuthComponents/LoginComponent";
+import LoginComponent from "./components/AuthComponents/LoginComponent";
 import { SignupComponent } from "./components/AuthComponents/SignupComponent";
 import ProductPage from "./pages/ProductPage";
 import AboutPage from "./pages/AboutPage"; // You'll need to create this

@@ -2,7 +2,9 @@ import { Label, TextInput, Select, Textarea, Button } from "flowbite-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useCreateProductsMutation } from "../../redux/api";
+import { useCreateProductsMutation } from "../../redux/feature/car/car";
+
+
 
 const schemaValidation = z.object({
   make: z.string().min(2, "Minimum 2 characters required"),
@@ -238,6 +240,7 @@ export function CreateProductForm({ accessToken }) {
           >
             {isLoading ? "Processing..." : "Add Vehicle"}
           </Button>
+         
         </div>
 
         {/* Status messages */}

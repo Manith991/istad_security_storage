@@ -1,10 +1,13 @@
 
 import { Button, Checkbox, Label, TextInput } from "flowbite-react";
-import { Link } from "react-router-dom";
+import { data, Link } from "react-router-dom";
+import { NavbarComponent } from "../HeaderFooter/NavbarComponent";
 
 export function SignupComponent() {
   return (
-     <div className="flex justify-center items-center h-screen mx-5">
+    <>
+    <NavbarComponent/>
+    <div className="flex justify-center items-center h-screen mx-5">
         <form className="flex max-w-md w-full rounded-xl p-20 flex-col gap-4 bg-gray-900 shadow-lg">
       <div>
         <div className="mb-2 block">
@@ -35,7 +38,8 @@ export function SignupComponent() {
       </div>
       <Button type="submit">Register new account</Button>
     </form>
-     </div>
-    
+     </div>  
+    </>
+     
   );
 }
